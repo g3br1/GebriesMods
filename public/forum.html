@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форум — G's Mods</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header id="main-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="G's Mods — на головну">
+        <img class="logo__img logo__img--on-light" src="assets/img/logo.svg" alt="" height="46">
+        <img class="logo__img logo__img--on-dark" src="assets/img/logo-light.svg" alt="" height="46">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="games.html">Ігри</a></li>
+          <li><a href="app.html#/mods">Моди</a></li>
+          <li><a href="app.html#/explore">Modrinth</a></li>
+          <li><a href="forum.html">Форум</a></li>
+          <li><a href="app.html#/upload">Завантажити мод</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Перемкнути світлу/темну тему"></button>
+        <a href="auth.html" class="btn btn--small" data-session-nav>Вхід</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container forum">
+    <div class="forum-head">
+      <div>
+        <h1 id="forum-title">Форум спільноти</h1>
+        <p class="lead">Питання про встановлення, поради авторам модів і просто розмови про ігри.</p>
+      </div>
+      <form class="forum-search" action="forum.html" method="get" role="search">
+        <label for="forum-q" class="visually-hidden">Пошук тем</label>
+        <input id="forum-q" name="q" type="search" placeholder="Пошук тем…">
+        <button type="submit" class="btn btn--ghost">Знайти</button>
+      </form>
+    </div>
+
+    <!-- Вміст будує js/forum.js залежно від адреси:
+         forum.html                — розділи та останні теми
+         forum.html?category=help  — теми розділу
+         forum.html?topic=5&page=2 — повідомлення теми
+         forum.html?new=1          — створення теми
+         forum.html?q=текст        — пошук -->
+    <div id="forum-root" aria-live="polite">
+      <div class="loader-block" role="status"><span class="spinner" aria-hidden="true"></span> Завантаження форуму…</div>
+    </div>
+  </main>
+
+  <a href="#main-header" class="fixed-top-btn" aria-label="Повернутися вгору">↑</a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>ModVault &copy; 2026 — Навчальний проєкт</p>
+      <ul class="footer-links">
+        <li><a href="api-docs.html">REST API (Swagger)</a></li>
+        <li><a href="app.html#/explore">Пошук на Modrinth</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/layout.js" defer></script>
+  <script src="js/forum.js" defer></script>
+</body>
+</html>

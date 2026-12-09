@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вхід у кабінет — GebrieMods</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header id="main-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="G's Mods — на головну">
+        <img class="logo__img logo__img--on-light" src="assets/img/logo.svg" alt="" height="46">
+        <img class="logo__img logo__img--on-dark" src="assets/img/logo-light.svg" alt="" height="46">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="games.html">Ігри</a></li>
+          <li><a href="app.html#/mods">Моди</a></li>
+          <li><a href="app.html#/explore">Modrinth</a></li>
+          <li><a href="forum.html">Форум</a></li>
+          <li><a href="app.html#/upload">Завантажити мод</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Перемкнути світлу/темну тему"></button>
+        <a href="auth.html" class="btn btn--small" data-session-nav>Вхід</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container auth-page">
+    <section class="auth-card panel" aria-labelledby="auth-heading">
+      <h1 id="auth-heading">Вхід до акаунту</h1>
+
+      <div id="session-panel" class="session-panel" aria-live="polite"></div>
+
+      <div class="tabs" role="tablist" aria-label="Режим форми">
+        <button type="button" role="tab" class="tabs__btn" id="mode-login-btn" data-mode="login" aria-selected="true" aria-controls="auth-form">Вхід</button>
+        <button type="button" role="tab" class="tabs__btn" id="mode-register-btn" data-mode="register" aria-selected="false" aria-controls="auth-form">Реєстрація</button>
+      </div>
+
+      <form id="auth-form" class="auth-form" action="#" method="post" novalidate>
+        <div class="form-field">
+          <label id="login-label" for="login-input">Логін або email</label>
+          <input id="login-input" name="login" type="text" autocomplete="username" placeholder="Введіть логін або email" required aria-describedby="login-hint">
+          <small id="login-hint" class="hint" aria-live="polite"></small>
+        </div>
+
+        <div class="form-field" id="email-field" hidden>
+          <label for="email-input">Email</label>
+          <input id="email-input" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+        </div>
+
+        <div class="form-field">
+          <label for="password-input">Пароль</label>
+          <input id="password-input" name="password" type="password" autocomplete="current-password" placeholder="Введіть пароль" required>
+          <div class="strength" id="password-strength" hidden aria-hidden="true"><span></span></div>
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" id="show-password"> Показати пароль
+        </label>
+
+        <div class="form-field" id="role-field" hidden>
+          <label for="role-select">Тип акаунта</label>
+          <select id="role-select" name="role">
+            <option value="user">Гравець — завантажую та коментую моди</option>
+            <option value="modder">Автор модів — ще й публікую власні</option>
+          </select>
+        </div>
+
+        <button type="submit" id="auth-submit-btn" class="btn btn--primary btn--block">Увійти</button>
+      </form>
+
+      <p id="auth-message" class="form-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>GebrieMods &copy; 2026 — Навчальний проєкт</p>
+    </div>
+  </footer>
+
+  <script src="js/layout.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

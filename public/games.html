@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог ігор — ModVault</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header id="main-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="G's Mods — на головну">
+        <img class="logo__img logo__img--on-light" src="assets/img/logo.svg" alt="" height="46">
+        <img class="logo__img logo__img--on-dark" src="assets/img/logo-light.svg" alt="" height="46">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="games.html">Ігри</a></li>
+          <li><a href="app.html#/mods">Моди</a></li>
+          <li><a href="app.html#/explore">Modrinth</a></li>
+          <li><a href="forum.html">Форум</a></li>
+          <li><a href="app.html#/upload">Завантажити мод</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Перемкнути світлу/темну тему"></button>
+        <a href="auth.html" class="btn btn--small" data-session-nav>Вхід</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container page-grid">
+    <main id="main" class="page-grid__main page-games">
+      <section class="section" aria-labelledby="games-title">
+        <h1 id="games-title">Підтримувані ігри</h1>
+        <p class="lead">Оберіть гру, щоб переглянути доступні модифікації, ресурспаки та інструменти.</p>
+
+        <!-- React SSR: кнопка «Додати гру» (лише для адміністратора) -->
+        <!--SSR:games-admin-->
+        <!-- React SSR: картки ігор із server/data/games.json -->
+        <!--SSR:games-grid-->
+      </section>
+
+      <section class="section panel" aria-labelledby="compare-title">
+        <h2 id="compare-title">Порівняння платформ</h2>
+        <div class="table-wrap">
+          <table class="versions-table">
+            <caption>Технічні дані підтримуваних ігор</caption>
+            <thead>
+              <tr>
+                <th scope="col">Гра</th>
+                <th scope="col">Жанр</th>
+                <th scope="col">Актуальна версія</th>
+                <th scope="col">Завантажувач модів</th>
+                <th scope="col">Модів</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!--SSR:games-table-->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section panel" aria-labelledby="start-title">
+        <h2 id="start-title">Як почати модити</h2>
+        <ol class="install-steps">
+          <li>Зробіть резервну копію збережень і теки гри.</li>
+          <li>Встановіть завантажувач модів, вказаний у таблиці вище.</li>
+          <li>Завантажте мод зі сторінки мода та розпакуйте його в теку <code>mods</code>.</li>
+          <li>Запустіть гру й перевірте, що мод з'явився у списку.</li>
+        </ol>
+
+        <h3>Що ви знайдете на ModVault</h3>
+        <ul class="feature-list">
+          <li>Моди геймплею, інтерфейсу та графіки.</li>
+          <li>Патчі продуктивності та виправлення помилок.</li>
+          <li>Інструменти для авторів: редактори, конвертери, шаблони.</li>
+        </ul>
+      </section>
+    </main>
+
+    <aside class="sticky-note" aria-labelledby="tip-title">
+      <h2 id="tip-title">Підказка</h2>
+      <p>На сторінці мода є таблиця версій, коментарі та форма звіту про помилки.</p>
+      <p><a href="mod-details.html?id=1">Подивитися приклад →</a></p>
+    </aside>
+  </div>
+
+  <a href="#main-header" class="fixed-top-btn" aria-label="Повернутися вгору">↑</a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>ModVault &copy; 2026 — Навчальний проєкт</p>
+      <ul class="footer-links">
+        <li><a href="api-docs.html">REST API (Swagger)</a></li>
+        <li><a href="app.html#/explore">Пошук на Modrinth</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/layout.js" defer></script>
+</body>
+</html>

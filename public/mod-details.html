@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сторінка мода — GebrieMods</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header id="main-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="G's Mods — на головну">
+        <img class="logo__img logo__img--on-light" src="assets/img/logo.svg" alt="" height="46">
+        <img class="logo__img logo__img--on-dark" src="assets/img/logo-light.svg" alt="" height="46">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="games.html">Ігри</a></li>
+          <li><a href="app.html#/mods">Моди</a></li>
+          <li><a href="app.html#/explore">Modrinth</a></li>
+          <li><a href="forum.html">Форум</a></li>
+          <li><a href="app.html#/upload">Завантажити мод</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Перемкнути світлу/темну тему"></button>
+        <a href="auth.html" class="btn btn--small" data-session-nav>Вхід</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" data-mod-id="<!--SSR:modId-->">
+    <!-- React SSR: шапка мода (дані з server/data/mods.json, стан схвалення — із сесії) -->
+    <!--SSR:mod-hero-->
+
+    <div class="mod-layout">
+      <div class="mod-layout__main">
+        <!-- React SSR: опис, маркований і нумерований списки, скріншоти -->
+        <!--SSR:mod-details-->
+
+        <!-- Коментарі: зберігаються у файлі на сервері, підвантажуються порціями (GET ?page=N) -->
+        <section id="comments-box" class="panel" aria-labelledby="comments-title">
+          <div class="section__head">
+            <h2 id="comments-title">Коментарі <span class="counter" id="comments-total"></span></h2>
+          </div>
+
+          <div id="comment-auth-notice" aria-live="polite"></div>
+
+          <form id="comment-form" class="comment-form">
+            <label for="comment-text" class="visually-hidden">Текст коментаря</label>
+            <textarea id="comment-text" name="text" rows="3" maxlength="500" placeholder="Поділіться враженнями або питанням..." required></textarea>
+            <div class="comment-form__footer">
+              <span class="char-counter" id="comment-chars" aria-live="polite">0 / 500</span>
+              <button type="submit" class="btn btn--primary" id="comment-submit-btn">Надіслати</button>
+            </div>
+          </form>
+
+          <p id="comment-status" class="form-message" role="status" aria-live="polite"></p>
+
+          <ul id="comments-list" class="comment-list" aria-live="polite" aria-busy="false"></ul>
+
+          <nav class="pager" aria-label="Сторінки коментарів">
+            <button type="button" class="btn btn--ghost btn--small" id="prev-page">← Новіші</button>
+            <span id="page-info">Сторінка 1</span>
+            <button type="button" class="btn btn--ghost btn--small" id="next-page">Старіші →</button>
+          </nav>
+        </section>
+      </div>
+
+      <aside class="mod-layout__side">
+        <!-- React SSR: таблиця файлів і версій -->
+        <!--SSR:mod-files-->
+
+        <section class="panel" aria-labelledby="bug-title">
+          <h2 id="bug-title">Повідомити про помилку</h2>
+          <!-- Форма з різними типами елементів вводу: input, select, textarea -->
+          <form id="bug-form" class="bug-form" action="#" method="post" novalidate>
+            <div class="form-field">
+              <label for="reporter-name">Ваш нікнейм</label>
+              <input id="reporter-name" name="reporter" type="text" maxlength="32" placeholder="Наприклад, gebrie">
+            </div>
+
+            <div class="form-field">
+              <label for="bug-severity">Рівень критичності</label>
+              <select id="bug-severity" name="severity">
+                <option value="minor">Незначна проблема</option>
+                <option value="gameplay">Впливає на ігровий процес</option>
+                <option value="crash">Виліт гри / критична помилка</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="bug-description">Опис помилки</label>
+              <textarea id="bug-description" name="description" rows="4" minlength="10" placeholder="Опишіть кроки відтворення помилки..." required aria-describedby="bug-hint"></textarea>
+              <small id="bug-hint" class="hint">Щонайменше 10 символів. Звіт побачить адміністратор.</small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Надіслати звіт</button>
+            <p id="bug-message" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <a href="#main-header" class="fixed-top-btn" aria-label="Повернутися вгору">↑</a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>GebrieMods &copy; 2026 — Навчальний проєкт</p>
+      <ul class="footer-links">
+        <li><a href="api-docs.html">REST API (Swagger)</a></li>
+        <li><a href="games.html">Ігри</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/layout.js" defer></script>
+  <script src="js/mod-page.js" defer></script>
+</body>
+</html>

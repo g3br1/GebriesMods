@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GebrieMods — платформа модифікацій для ігор: моди, патчі, ресурспаки та інструменти.">
+  <title>GebrieMods — Платформа модифікацій</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header id="main-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="G's Mods — на головну">
+        <img class="logo__img logo__img--on-light" src="assets/img/logo.svg" alt="" height="46">
+        <img class="logo__img logo__img--on-dark" src="assets/img/logo-light.svg" alt="" height="46">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="games.html">Ігри</a></li>
+          <li><a href="app.html#/mods">Моди</a></li>
+          <li><a href="app.html#/explore">Modrinth</a></li>
+          <li><a href="forum.html">Форум</a></li>
+          <li><a href="app.html#/upload">Завантажити мод</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Перемкнути світлу/темну тему"></button>
+        <a href="auth.html" class="btn btn--small" data-session-nav>Вхід</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Банер із CSS-анімацією фону -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Платформа ігрових модифікацій</p>
+      <h1 id="hero-title">Твої моди <span class="accent">без зайвого ризику</span></h1>
+      <p class="hero__lead">Завантажуйте перевірені архіви, діліться власними модами та обговорюйте їх зі спільнотою.</p>
+      <form class="hero-search" action="app.html" method="get" role="search">
+        <label for="hero-q" class="visually-hidden">Пошук модів</label>
+        <input id="hero-q" name="q" type="search" placeholder="Наприклад: Armory, UI, оптимізація">
+        <button class="btn btn--primary" type="submit">Знайти</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="container page-grid">
+    <main id="main" class="page-grid__main">
+      <!-- React SSR: віджет стану (тема залежить від часу/cookie, дані — з файлів на сервері) -->
+      <div class="widget-slot">
+        <div id="ssr-widget-root"><!--SSR:status--></div>
+        <button type="button" class="btn btn--ghost btn--small widget-slot__refresh" data-widget-refresh>↻ Оновити</button>
+      </div>
+
+      <section aria-labelledby="hub-title" class="section">
+        <h2 id="hub-title" class="section__title">Куди далі?</h2>
+        <!-- Графічний елемент із картою посилань -->
+        <img class="hub-banner" src="assets/img/banner-hub.svg" alt="Ліва частина — каталог ігор, права — мод тижня Re:Armory" usemap="#hub-map" width="800" height="240">
+        <map name="hub-map">
+          <area shape="rect" coords="0,0,400,240" href="games.html" alt="Перейти до каталогу ігор">
+          <area shape="rect" coords="401,0,800,240" href="forum.html" alt="Відкрити мод тижня Re:Armory Overhaul">
+        </map>
+      </section>
+
+      <section aria-labelledby="top-title" class="section">
+        <div class="section__head">
+          <h2 id="top-title" class="section__title">Популярні модифікації</h2>
+          <a href="app.html#/mods?sort=downloads" class="link-more">Усі моди →</a>
+        </div>
+        <!-- React SSR: картки модів із server/data/mods.json -->
+        <!-- SSR:popular -->
+      </section>
+    </main>
+
+    <!-- Плаваючий елемент position: sticky -->
+    <aside class="sticky-note" aria-labelledby="quick-title">
+      <h2 id="quick-title">Швидкі категорії</h2>
+      <ul class="chip-list">
+        <li><a class="chip" href="app.html#/mods?category=Геймплей">Геймплей</a></li>
+        <li><a class="chip" href="app.html#/mods?category=Інтерфейс">Інтерфейс</a></li>
+        <li><a class="chip" href="app.html#/mods?category=Графіка">Графіка</a></li>
+        <li><a class="chip" href="app.html#/mods?category=Оптимізація">Оптимізація</a></li>
+      </ul>
+      <p class="sticky-note__hint">Автор модів? <a href="app.html#/upload">Завантажте свій архів</a> — це займе хвилину.</p>
+    </aside>
+  </div>
+
+  <!-- Плаваючий елемент position: fixed -->
+  <a href="#main-header" class="fixed-top-btn" aria-label="Повернутися вгору">↑</a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>GebrieMods &copy; 2026 — Навчальний проєкт</p>
+      <ul class="footer-links">
+        <li><a href="api-docs.html">REST API (Swagger)</a></li>
+        <li><a href="games.html">Ігри</a></li>
+        <li><a href="app.html#/explore">Пошук на Modrinth</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/layout.js" defer></script>
+  <script src="js/ssr-widget.js" defer></script>
+</body>
+</html>

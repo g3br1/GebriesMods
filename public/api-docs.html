@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REST API — GebrieMods</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <style>
+    body { margin: 0; background: #fafafa; }
+    .docs-bar { padding: 12px 20px; background: #12161c; color: #fff; font-family: system-ui, sans-serif; }
+    .docs-bar a { color: #f0a540; }
+  </style>
+</head>
+<body>
+  <div class="docs-bar"><a href="index.html">← GebrieMods</a> · Документація REST API (OpenAPI 3, Swagger UI)</div>
+  <div id="swagger-ui"></div>
+  <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+  <script>
+    window.addEventListener("load", () => {
+      window.SwaggerUIBundle({ url: "/api/openapi.json", dom_id: "#swagger-ui", withCredentials: true });
+    });
+  </script>
+</body>
+</html>

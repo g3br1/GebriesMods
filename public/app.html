@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моди — ModVault</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <header id="main-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="G's Mods — на головну">
+        <img class="logo__img logo__img--on-light" src="assets/img/logo.svg" alt="" height="46">
+        <img class="logo__img logo__img--on-dark" src="assets/img/logo-light.svg" alt="" height="46">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="games.html">Ігри</a></li>
+          <li><a href="app.html#/mods">Моди</a></li>
+          <li><a href="app.html#/explore">Modrinth</a></li>
+          <li><a href="forum.html">Форум</a></li>
+          <li><a href="app.html#/upload">Завантажити мод</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Перемкнути світлу/темну тему"></button>
+        <a href="auth.html" class="btn btn--small" data-session-nav>Вхід</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Сюди монтується React-застосунок із клієнтським роутингом (#/mods, #/explore, #/upload, #/admin) -->
+  <main id="main" class="container">
+    <div id="app-root">
+      <div class="loader-block" role="status"><span class="spinner" aria-hidden="true"></span> Завантаження застосунку…</div>
+    </div>
+    <noscript><p class="panel">Для цієї сторінки потрібен JavaScript.</p></noscript>
+  </main>
+
+  <a href="#main-header" class="fixed-top-btn" aria-label="Повернутися вгору">↑</a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>ModVault &copy; 2026 — Навчальний проєкт</p>
+      <ul class="footer-links">
+        <li><a href="api-docs.html">REST API (Swagger)</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- React 18 (UMD) віддається сервером з node_modules — див. server/index.js -->
+  <script src="/vendor/react/react.production.min.js"></script>
+  <script src="/vendor/react-dom/react-dom.production.min.js"></script>
+  <script src="js/layout.js" defer></script>
+  <script type="module" src="js/app/main.js"></script>
+</body>
+</html>
