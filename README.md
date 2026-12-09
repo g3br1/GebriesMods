@@ -204,4 +204,6 @@ The project covers six lab assignments of the *Web technologies & React* course:
 
 ## License
 
+Released under the MIT License.
+
 Educational project. Not affiliated with Nexus Mods or Modrinth.
