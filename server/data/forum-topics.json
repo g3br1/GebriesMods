@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "categoryId": "news",
+    "title": "Правила форуму G's Mods",
+    "author": "admin",
+    "authorId": 2,
+    "createdAt": "2026-12-04T15:48:59.525Z",
+    "lastPostAt": "2026-12-04T15:48:59.525Z",
+    "lastPostAuthor": "admin",
+    "postCount": 1,
+    "views": 12,
+    "pinned": true,
+    "locked": true
+  }
+]

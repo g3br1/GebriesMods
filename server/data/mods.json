@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "Fabric API",
+    "gameId": "minecraft",
+    "category": "Інструменти",
+    "author": "admin",
+    "authorId": 2,
+    "summary": "Допоміжний мод для Fabric",
+    "description": "Essential hooks for modding with Fabric.",
+    "features": [
+      "Exposing functionality that is useful but difficult to access for many mods such as particles, biomes and dimensions",
+      "Adding events, hooks and APIs to improve interoperability between mods.",
+      "Essential features such as registry synchronization and adding information to crash reports.",
+      "An advanced rendering API designed for compatibility with optimization mods and graphics overhaul mods."
+    ],
+    "installSteps": [],
+    "cover": "/media/1-2e0e3ddf-6c11-4470-8970-2ced157bb8d0.png",
+    "downloads": 0,
+    "endorsedBy": [],
+    "files": [
+      {
+        "id": 1,
+        "version": "0.169.2+26.3",
+        "gameVersion": "26.3",
+        "fileName": "fabric-api-0.169.0_26.3.jar",
+        "storedName": "1-7fcfce5a-b4ea-4c06-bd2d-c78c3cc77f5d.jar",
+        "size": 1830910,
+        "uploadedAt": "2026-12-08T16:41:59.216Z"
+      }
+    ],
+    "createdAt": "2026-12-08T16:41:59.179Z",
+    "updatedAt": "2026-12-08T16:41:59.231Z"
+  }
+]

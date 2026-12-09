@@ -1,0 +1,33 @@
+[
+  {
+    "id": "s-t-a-l-k-e-r-shadow-of-chernobyl",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "genre": "RPG",
+    "gameVersion": "1.0.0",
+    "loader": "JSGME",
+    "description": "S.T.A.L.K.E.R.: Тінь Чорнобиля (Shadow of Chernobyl) — це культова відеогра 2007 року від української студії GSC Game World, яка поєднує шутер від першої особи, survival horror та елементи рольової гри. Її можна придбати в Steam та на консолях (зокрема PlayStation у складі оновленого видання).",
+    "cover": null,
+    "createdAt": "2026-12-04T18:30:22.497Z",
+    "updatedAt": "2026-12-04T19:39:32.889Z"
+  },
+  {
+    "id": "minecraft",
+    "title": "Minecraft",
+    "genre": "Sandbox",
+    "gameVersion": "26.3",
+    "loader": "Fabric, Forge, NeoForge",
+    "description": "Minecraft - це відеогра в жанрі пісочниці у відкритому світі з поглядом від першої/третьої особи, розроблена та видана Mojang Studios у 2011 році. Гра започаткувала однойменну серію, для всіх творів якої характерний мінімалістичний кубічний дизайн.",
+    "cover": "/media/game-minecraft-7fbe3546-45bd-43cd-afa1-09e0ae970ae0.png",
+    "createdAt": "2026-12-08T16:37:16.540Z"
+  },
+  {
+    "id": "cyberpunk2077",
+    "title": "Cyberpunk2077",
+    "genre": "Action-RPG",
+    "gameVersion": "2.5",
+    "loader": "Vortex",
+    "description": "Cyberpunk 2077 — це рольовий бойовик у жанрі кіберпанк з відкритим світом від студії CD Projekt RED. Гра вийшла у грудні 2020 року за мотивами настільної гри Cyberpunk 2020 Майка Пондсміта",
+    "cover": "/media/game-cyberpunk2077-dd3e6db6-95f7-4d78-a806-a3e0df02febc.jpg",
+    "createdAt": "2026-12-08T16:40:02.557Z"
+  }
+]
