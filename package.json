@@ -1,0 +1,21 @@
+{
+  "name": "gebriemods",
+  "version": "1.0.0",
+  "description": "GebrieMods — навчальний сайт ігрового модингу (HTML/CSS/JS, React, Express)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
