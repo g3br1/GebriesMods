@@ -6,6 +6,21 @@ G’s Mods is a community site for game modifications, inspired by Nexus Mods. P
 
 It is an educational project built with plain HTML/CSS/JavaScript, React and Node.js + Express. There is no database and no build step: data lives in JSON files, and React is served straight from `node_modules`.
 
+
+## 📄 License
+
+This project is licensed under the **[MIT License](LICENSE)**. You are free to use, modify, and distribute this software for personal or commercial purposes.
+
+
+## Author
+
+**Ihor Lemeshko (@g3br1)**  
+
+<a href="https://github.com/g3br1">
+  <img src="https://github.com/g3br1.png" width="128" height="128" alt="Ihor Lemeshko" style="border-radius: 50%;" />
+</a>
+
+
 ## Features
 
 - **Mod catalog.** Search, filter by game and category, sort by downloads, endorsements or date.
@@ -201,9 +216,3 @@ Each collection is a JSON array in `server/data/<name>.json`. All writes go thro
 ## Course requirements
 
 The project covers six lab assignments of the *Web technologies & React* course: site structure, semantic HTML/CSS, JavaScript events, React with AJAX, a Node.js server with SSR and authentication, and a REST API with React routing. The detailed mapping of every requirement to the code is in the [Ukrainian README](README.uk.md#відповідність-вимогам).
-
-## License
-
-Released under the MIT License.
-
-Educational project. Not affiliated with Nexus Mods or Modrinth.
